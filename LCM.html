@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCM Quest - Find the Treasure!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>LCM Quest: Unlock the Treasure Map!</h1>
+    <p>Calculate the Least Common Multiple (LCM) to connect the paths. Hint: LCM is the smallest number that is a multiple of both!</p>
+    
+    <div id="game">
+        <div id="level">Level 1: Find LCM of 4 and 6</div>
+        <div id="map">
+            <div id="path1" class="path"></div>
+            <div id="path2" class="path"></div>
+            <div id="connection" class="path"></div>
+        </div>
+        <input type="number" id="answer" placeholder="Enter LCM here">
+        <button onclick="checkAnswer()">Check!</button>
+        <div id="feedback"></div>
+        <div id="hint">Multiples of 4: 4,8,12,16... Multiples of 6: 6,12,18...</div>
+    </div>
+    
+    <div id="win" class="treasure">🎉 Treasure Found! Great job learning LCM. The paths meet at the smallest shared multiple.</div>
+    <button onclick="nextLevel()" id="next" style="display:none;">Next Level</button>
+    <button onclick="resetGame()">Restart</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+body { 
+    font-family: Arial, sans-serif; 
+    text-align: center; 
+    background-color: #f0f8ff; 
+    color: #333; 
+}
+
+#map { 
+    width: 400px; 
+    height: 200px; 
+    border: 2px solid #8B4513; 
+    margin: 20px auto; 
+    position: relative; 
+    background: linear-gradient(to bottom, #90EE90, #DDA0DD); 
+}
+
+.path { 
+    position: absolute; 
+    height: 4px; 
+    background-color: gray; 
+    transition: background-color 0.5s; 
+}
+
+#path1 { 
+    top: 50px; 
+    left: 50px; 
+    width: 100px; 
+}
+
+#path2 { 
+    top: 150px; 
+    left: 50px; 
+    width: 100px; 
+}
+
+#connection { 
+    top: 100px; 
+    left: 150px; 
+    height: 4px; 
+    width: 0px; 
+    background-color: gold; 
+    transition: width 0.5s; 
+}
+
+input { 
+    padding: 10px; 
+    font-size: 18px; 
+    margin: 10px; 
+}
+
+button { 
+    padding: 10px 20px; 
+    font-size: 16px; 
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+}
+
+button:hover { 
+    background-color: #45a049; 
+}
+
+#hint, #feedback { 
+    font-size: 14px; 
+    margin: 10px; 
+    color: #666; 
+}
+
+.unlocked { 
+    background-color: green !important; 
+}
+
+.treasure { 
+    font-size: 24px; 
+    color: gold; 
+    display: none; 
+}
